@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:a6370e5301af6be355601cc84603e4278ebb8b77877463e4e109c908426d2479",
+  "claims": [
+    {
+      "id": "claim_89b5e98dba774a3cb779cf7e2c2da0c5",
+      "statement": "当前唯一维护的产物是 qa-skill/；_archive/qa-skill-minimal 是禁止安装的已弃用实验分支。",
+      "evidence": [
+        {
+          "resource": "repo://README.md",
+          "version": "repo-file-v1:sha256:4200e4ce0fcafdd5eca48b9b3cac0b13e79d99c305e5f0143bf85d563eb4d16d"
+        },
+        {
+          "resource": "repo://_archive/README.md",
+          "version": "repo-file-v1:sha256:06ad4f6f4679f4b0e380d798405d22090f66d30fb2a21504c662581217d2b263"
+        }
+      ]
+    },
+    {
+      "id": "claim_3e81c3256fbb4632b4226bccc10d68a7",
+      "statement": "仓库在 2026-08 完成 QA Prior 重构后停更；停更期间治理只改文档与索引，不改 qa-skill/、tests/ 或 benchmarks/。",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md",
+          "version": "repo-file-v1:sha256:cc8586c3d41dbfa0f82b76d6070191fd99e3d763b141899c1ed70789f7cba359"
+        },
+        {
+          "resource": "repo://README.md",
+          "version": "repo-file-v1:sha256:4200e4ce0fcafdd5eca48b9b3cac0b13e79d99c305e5f0143bf85d563eb4d16d"
+        }
+      ]
+    },
+    {
+      "id": "claim_98a49a915796452eab6627f1b761a0e0",
+      "statement": "本仓没有 CI 工作流和 package.json，测试直接用 Node 内置 runner（node --test）运行。",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md",
+          "version": "repo-file-v1:sha256:cc8586c3d41dbfa0f82b76d6070191fd99e3d763b141899c1ed70789f7cba359"
+        },
+        {
+          "resource": "repo://tests/functional-validation/README.md",
+          "version": "repo-file-v1:sha256:ee9a6e4cef46049ebea0856a22bec085e952ec1cf4cad8841e33b78bcfe9677e"
+        }
+      ]
+    },
+    {
+      "id": "claim_559fe36adfb94c3ab2e7de1aa8059865",
+      "statement": "2026-12-20 的测试基线是：qa-report-scope-boundary 2 pass / 0 fail，functional-validation/contracts 42 pass / 2 fail，qa-skill-pack 仍有大量历史契约失败。",
+      "evidence": [
+        {
+          "resource": "repo://tests/functional-validation/contracts.test.mjs",
+          "version": "repo-file-v1:sha256:ead994cf7bb866a884f5ecf65f66eeda8732f5537c1e56b43a4b9986cd3ffaf2"
+        },
+        {
+          "resource": "repo://tests/qa-report-scope-boundary.test.mjs",
+          "version": "repo-file-v1:sha256:9c7035c9ed0c2dfc56e3bc75dad51ea4bec5d30e147bf249cb53eef59ae5edce"
+        },
+        {
+          "resource": "repo://tests/qa-skill-pack.test.mjs",
+          "version": "repo-file-v1:sha256:894f50be7960f04808a3e3f0b91f8b72df8be53e877d9e249b68f6f01c41cd06"
+        }
+      ]
+    },
+    {
+      "id": "claim_0f1f851e7d46421aaa8733be75459831",
+      "statement": "docs/ 下的 22 份 Markdown 是设计、需求、阶段汇报与实验/回归结果等历史资料，不是现行流程或 ADR。",
+      "evidence": [
+        {
+          "resource": "repo://docs/QA-skill%E5%BC%80%E5%8F%91%E6%96%87%E6%A1%A3-0813.md",
+          "version": "repo-file-v1:sha256:2e7bfeeaf7c839be3cbc3238846f077729a1095581b520602449f7173cbde7ff"
+        },
+        {
+          "resource": "repo://docs/adr/README.md",
+          "version": "repo-file-v1:sha256:286dc08b596b6fa1853f998562eeb43d8d96812aff49ca5e8900269995d77e84"
+        }
+      ]
+    },
+    {
+      "id": "claim_67d337519c9244eaa7e605a1768dc340",
+      "statement": "benchmarks/ 中的真实项目清单仍是 draft，SWE-bench 候选仍是 needs-snapshot-freeze，不能作为 skill 有效性的证据。",
+      "evidence": [
+        {
+          "resource": "repo://benchmarks/real-projects/manifest.json",
+          "version": "repo-file-v1:sha256:af55c493907e87be2c24a4da359a0744e54df8257d8c6f7fac8d898a644b5fbc"
+        },
+        {
+          "resource": "repo://benchmarks/swe-bench-verified/candidates.json",
+          "version": "repo-file-v1:sha256:b1e9a178f3e7cf97ec538f79929de4d5ab66fe37a32be2d8e28218568ea9fe5d"
+        }
+      ]
+    },
+    {
+      "id": "claim_5fdd3e94eba44661afc9a00eea162c71",
+      "statement": "2026-12-20 的最小治理补齐新增了 AGENTS.md、docs/adr/ 的索引/模板/0000 采用记录，以及最小 openwiki/ 页面。",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md",
+          "version": "repo-file-v1:sha256:cc8586c3d41dbfa0f82b76d6070191fd99e3d763b141899c1ed70789f7cba359"
+        },
+        {
+          "resource": "repo://docs/adr/0000-adopt-madr.md",
+          "version": "repo-file-v1:sha256:7b274fcb879f4c3e72a068ce1118788b05204243028399f138a3606ade25d3f3"
+        },
+        {
+          "resource": "repo://docs/adr/README.md",
+          "version": "repo-file-v1:sha256:286dc08b596b6fa1853f998562eeb43d8d96812aff49ca5e8900269995d77e84"
+        }
+      ]
+    },
+    {
+      "id": "claim_83ebac5e221242af8cab25f2096bdb37",
+      "statement": "OpenWiki 初始化生成的 .github/workflows/openwiki-update.yml 定时更新工作流未被保留；仓库保持无 CI，恢复开发后再决定是否接入。",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md",
+          "version": "repo-file-v1:sha256:cc8586c3d41dbfa0f82b76d6070191fd99e3d763b141899c1ed70789f7cba359"
+        },
+        {
+          "resource": "repo://README.md",
+          "version": "repo-file-v1:sha256:4200e4ce0fcafdd5eca48b9b3cac0b13e79d99c305e5f0143bf85d563eb4d16d"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-19T19:33:01.286Z"
+  }
+}

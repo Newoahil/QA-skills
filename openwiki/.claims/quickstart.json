@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:5050f3655e777b9ac083a25f55a9c91df998e577d9a9796bfc23b04332662849",
+  "claims": [
+    {
+      "id": "claim_8611cd43f69644dea0b3019eab70378d",
+      "statement": "安装时只把 qa-skill/ 的 SKILL.md 与 references/ 放到 skills/qa-skill，把 qa.md 与 qa-facet.md 单独放到 agents/；不要安装 _archive/，安装后重启 opencode。",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L49-L67",
+          "version": "repo-lines-v1:sha256:b3309c5f14e13b13a7371ea90a0e326110ccf50f287fdadd60bb2dedc66a4dfc:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA5N2E2NGVhNjgwZWFlMzE2ZGU1ZjViZTFjMmVlYmIzNzA0MWZkODdiNGU3Y2U2MzBjNjNmYzI5NzZlYjJlNTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRhNTFmOGIxYTk0YjUyN2I0NzUyNDFiOWIyYTZhODhjZDUxMDQxZTcwYTYyMWZjZWQzM2I2MjI4OTI3NDM4ZTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNhZTAwOTVhZmNiNWYzNWQ5NDkwNjgyNzQzYWM3NzUwN2Q0ODM3YWRmN2NlZDg4MzBmYTRmNDYxY2E2NGRiOGUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImYzNjExYzdkYTlhMDY3MjcwMTQ3NWUxN2IxYjk0MTU0M2RhYTY4Nzk1YzIyMDYwZWIyYzc3OWVhMTU3OGIwZjQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_5892d4a44a4c4e3fafbebf373b829d8a",
+      "statement": "推荐通过 qa 子 agent 调用；人工用 @qa 或切换 agent，自行加载 skill 是降级自检；全项目/门禁/发版请求会条件加载 full-qa.md，范围不明时先确认。",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L117-L127",
+          "version": "repo-lines-v1:sha256:9bff01ba83e320b6d47e104899bc7a2eaf6ee6ca4019148c56195d7e83ff0f9f:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVmMDE0NzQ2NTdjNzQxZDhlYTUzMWIwZDhhNDA0NWY4MjJhOTBmNmM4NTQzODNjZTk4NjMyOTU2NThiY2YwOWQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdlYjcwMjU3NTkzZGEwNmY2ODJhM2RkZGE1NGE5ZDI2MGQ0ZmM1MTRmNjQ1MjM3ZjVjYTc0YjA4ZjhkYTYxYTYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjUxM2QwODk0MzU2Yjc1NmVjZWMwN2EzNzA2YWU1MTlhNjAxNGIxNmY4ZmViOTI4OGU3MDg0NDc1MWEwMDI5ZWQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY3ZjMwMWMzMTBmNDQyNDY0ZDA1MmVhYmYyZDQzYTFmM2ZhZDQ0ZGRhZWMyMzhkMDQ2M2RlMmY2OGJhODMxNWMifQ"
+        },
+        {
+          "resource": "repo://README.md#L37-L45",
+          "version": "repo-lines-v1:sha256:c0b7ee1bb9d54ece05f023be10b2db45e31dd4fa2091c9ea8cea81977b77d0c8:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYWVmOTY1ZDdjYTIyN2UxODUwNDg0YWYwYzRmNTVjMjhiOTk3ODc0ZmE5ZDVhYzM1ZGU3MWRmNTAwM2Q5MDJjZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTU4YmMwMGM5MGRmOGU2MzkwMzM3ZWE0MTNiMmYyYjQxMTk3YjI5OWY3ZDNlZTY0NTljODM3MzY2ZjY4MmZiNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODFiNGEyNGNmNWYwNGU5NGE5ZWE3YzA5ZmZmYjY1NWYwYTM0MmY0MDJlOWMyN2U5ZjFhNzQ0ZmY5ZjlmN2ZiMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiY2FlMDA5NWFmY2I1ZjM1ZDk0OTA2ODI3NDNhYzc3NTA3ZDQ4MzdhZGY3Y2VkODgzMGZhNGY0NjFjYTY0ZGI4ZSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_fee1ae6ba06d4027a400785700289327",
+      "statement": "本仓无 CI；最小回归是 node --test tests/qa-report-scope-boundary.test.mjs（当前 2/2 通过），qa-skill-pack 测试因历史流水线断言大量失败。",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md",
+          "version": "repo-file-v1:sha256:cc8586c3d41dbfa0f82b76d6070191fd99e3d763b141899c1ed70789f7cba359"
+        },
+        {
+          "resource": "repo://tests/qa-report-scope-boundary.test.mjs",
+          "version": "repo-file-v1:sha256:9c7035c9ed0c2dfc56e3bc75dad51ea4bec5d30e147bf249cb53eef59ae5edce"
+        },
+        {
+          "resource": "repo://tests/qa-skill-pack.test.mjs",
+          "version": "repo-file-v1:sha256:894f50be7960f04808a3e3f0b91f8b72df8be53e877d9e249b68f6f01c41cd06"
+        }
+      ]
+    },
+    {
+      "id": "claim_3822685d3fd6408e9325d005ae71dfed",
+      "statement": "顶层治理入口是 AGENTS.md、docs/adr/README.md 与 openwiki/index.md；根 README 的「治理与索引」一节把它们列在一起。",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L94-L103",
+          "version": "repo-lines-v1:sha256:90ad23bde9e675d09c02215d1236e644b1998671075ee77201fe496b016f0df6:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMxMTMxODAyNTQ0NGEzNmFlNGNjNGEyODllY2QzZGUzNmZhZTAzY2Q0ODQ3MzdmMzczNjE3MDZlMGM3YWI3N2MiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZlOTIyNjhiNWJkYmNlY2VkZjc4OWQ1YTI4ZjBjOGZjODc5MmNmNjdmNDBiMDI4NjNiZDFjOTkwYzQyNTE1NDUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjA2NDBmMGY3ZTI0YzZiOWJiNDBlOTQ5MjZjOThhNGQ2NjY3MmVlNzZkM2ZjOTNmMWU1NTQ0NGVkZDAwNjkwNTIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjllNTY4MTg0MjdhMTUyZDZmYTAwMWUyNTYyYTY2OTc3NGZmODMxMGRkNzhiYzAzZjBiMzViYjc3Y2U0NWQyMWQifQ"
+        },
+        {
+          "resource": "repo://docs/adr/README.md",
+          "version": "repo-file-v1:sha256:286dc08b596b6fa1853f998562eeb43d8d96812aff49ca5e8900269995d77e84"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-19T19:33:01.286Z"
+  }
+}

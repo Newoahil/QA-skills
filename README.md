@@ -28,7 +28,9 @@ qa-skill/
 tests/regression/               bounded QA 回归 harness（run-qa-regression.mjs + 用法说明）
 docs/
 ├── QA-skill开发文档-0813.md    完整设计与开发文档
-├── p7 / p8 / p9 / p12 ...      各阶段实验与验证数据
+├── p7 / p8 / p9 / p12 ...      各阶段实验与验证数据（历史资料）
+└── adr/                        ADR 索引、MADR 4 模板与采用记录（2026-12-20 补齐）
+openwiki/                       OpenWiki 首页与最小仓库记忆（2026-12-20 初始化）
 _archive/                       已弃用产物（如 qa-skill-minimal），仅存历史，请勿安装
 ```
 
@@ -88,6 +90,17 @@ cp qa-skill/references/* "$skill/references/"
 cp qa-skill/agents/qa.md "$agents/qa.md"
 cp qa-skill/agents/qa-facet.md "$agents/qa-facet.md"
 ```
+
+## 治理与索引
+
+本仓 2026-08 后停更，只做最小治理维护，不再新增功能。
+
+- [`AGENTS.md`](AGENTS.md) — 项目记忆、维护边界与验证基线（先读）
+- [`docs/adr/README.md`](docs/adr/README.md) — ADR 索引与历史文档盘点
+- [`openwiki/index.md`](openwiki/index.md) — OpenWiki 首页（仓库 wiki）
+- [`qa-skill/README.md`](qa-skill/README.md) — 维护中的 skill 使用文档
+
+本仓无 CI；验证命令与 2026-12-20 基线见 `AGENTS.md` 的「验证」一节。
 
 ## 用法与流程
 
