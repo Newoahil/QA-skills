@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:757db3aa756a018a74694c9d8d705e8a2057b686ea0a5cbe7930023e4d9e2baf",
+  "claims": [
+    {
+      "id": "claim_aeacc0828b90431cbdaaef375e2cae61",
+      "statement": "qa 的只读边界由 agents/qa.md 的 opencode permission 焊死：产品文件 edit deny、仅 .qa/** 可写、webfetch/websearch 拒绝、task 仅允许 qa-facet。",
+      "evidence": [
+        {
+          "resource": "repo://qa-skill/agents/qa.md#L5-L27",
+          "version": "repo-lines-v1:sha256:1384daa1b4b77abb4f96c8d3151b6b35397637b77ddde6e2aaa462adb4a06cf3:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc4MjA3ZTg3Y2QwMzNjNDI3Yjg0MzUzYWEwNGIwNWM4NWM2NDcxMGI5NTg5ZDNjMTQ2MWI2YmQwYzUzZTFlMjciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIwMGRhOGRiM2NhOWQ5YThjMGMyY2NhNWEyMGVhNWE0MTA2MTgzMGJmODBiZWJiMjZiYWM3MjUyZmNkOGNlYjMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI2ZGU1ODRmOWZjNTk4NWYwZmM4ZmExNzBkOGRiNjYxYmIwZDRjMDk5OWEyMDlkM2FlM2EwZWNkY2E5NmI5NjMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJkYTBmN2NiNmIwZWVlZWExODI3YmQ1OWNjMWYzZWM0N2FjMjI0ZmJhNTliODkzN2E4YzU1OTZmOWFmMWRkMjQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_6dfdba182cab4261925563937a2a4407",
+      "statement": "qa-facet 是 hidden 的只读 subagent：edit 与 task 均 deny，不能委托，只返回 QA_FACET_RESULT 供 qa 收口。",
+      "evidence": [
+        {
+          "resource": "repo://qa-skill/agents/qa-facet.md#L5-L21",
+          "version": "repo-lines-v1:sha256:ab6256dfcc75f51d5449c75c8842bc7e6808ade880b1001fde9bed54a9ab8154:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk5OWFjNjVhNGNlMWUxYzJhMWJmOTJjOTE0ZTIzMjdkNzllODA2ZThlZWRiMDc3MDliYWEzMTIwNzA5YzRmZDYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU5ZmRlYjdjMmYxMWFjODQ5NjU1MjMwNDE4ZjE4MjkwYWExNTRkMjAyOTc0NDM2Mjg4NTAzOGUzMWZlMjUyNGMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJmM2ExNmRlM2U2ZjY2YjI5NGE2MjViMTZiZTA2ZTVkMmQxNzE2YzA2OWQ3ZmI3ZGQ5NTcyMGJjMmEzYzc4OTciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjYxMDUzODNkNTE3OWQwYzc5YWQ4NjZhN2ZkZjExY2UxMmE4ZmVmYzkzNTVjM2ZjMTg3NjQzMzI2NzQxOTdlYzIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_23f4799ca9f143d19eed1c7cccdff8c6",
+      "statement": "一份 QA 恰好输出一行 Overall Status:，取值只能是 PASS/FAIL/BLOCKED/NEEDS_HUMAN_REVIEW，整体取最坏子结果。",
+      "evidence": [
+        {
+          "resource": "repo://qa-skill/SKILL.md#L63-L75",
+          "version": "repo-lines-v1:sha256:d8886cb561bdc43f57b5392547c96ec97e029d3dfe4e208fbbde624b0516dc97:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ2ZWMwNjExOThkNzZiZjY4YzIyZWFhMWRhOGYzNGI1YWM1NDIyOGUwN2Q0NzQ3NWFkYTExMWFmZGZkZWZkOTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZkZGUzMGRlYjAwOGQ0MzlmMmIzNGJkYzhlZjU1MzU3ZGVlMjE1MTM2MWM2ZDE5N2I1OWNhMzZmZDg3NTM5ZTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNmZWE0NDYwNTI1ZGMwZDMzY2Q5NTVmOGI5YTdjYjg0MTk4ODljOGQzMWMwOThkZTQ1ZDQ2MDMzNDJhZDcwM2YiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjgxOWIxOTA1OTVkNTBjYmEwZWEzODNmNjA5ODViOGMwOTUzMzJmNWEyZjVlMThmOWQ4ZTFhMzIwN2JiMWY4NTAifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_0dbebdbef04c449691efbf5c7cca8b7b",
+      "statement": "默认对小 diff / 低风险走 lightweight QA，不派 facet、不跑全项目；只有高风险或多面向变更才加深或派有界 facet。",
+      "evidence": [
+        {
+          "resource": "repo://qa-skill/SKILL.md#L33-L39",
+          "version": "repo-lines-v1:sha256:326c85c683d04f3a57c7c300595352068d150e749801c2f54d52338152a04e0a:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODBlNzI0N2Q2NWQyNzg0ODFhYWY0ZjgxMmE5M2Y2ODE0YzBhYTU0MjQ3ZDkzZmU4Njk0MDQ2YjAxYTdiZmMxNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMmM5NWFhMjllM2E1NGE1NzFiMWY2OWQwOWY1ZWQzMmMzMjExYWJmYWM1ZDQ1N2ViYzNiODRhNjRlYWVjODNlYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjI3NzU2ZTJkMWEwOGEwZDgwOTQ2OWU3MzVhZThjZmNkMWVhNDM3NWIwMGViYzMxYjRhMTI1Zjg4YzcyYmEwMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZWY2NzhiZDI1ZTlkMmJhZDFjZDdlM2UxOTAzZjc2MTBkNWIyODYwMWYyMzM2MjI5MTdlYjE3MDFhZjcyYzI3NyJ9"
+        },
+        {
+          "resource": "repo://qa-skill/agents/qa.md#L34-L37",
+          "version": "repo-lines-v1:sha256:a5b81bcdec6fdffb24814c55184251200a32108a29e9ddc58f661d63d8c7038b:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTQ3YWEzMmI1ZjUwNTZhYWRiMzIyOGFkZjczMTRhMWFmN2ExMjhmZmQ3ODJhNjMzYjE1MzE2NjAwMmFlMmU2OSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYWM5MGEwYmJkODU3OTdiZmI5MmMwMzI3OWM2NmRlYWVjOTgxOTdiODgwOTZjYzA5M2I2MTdkNDIyOTE1NmRmOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMGZiNDAyNjQyN2ZjN2FiNDJjODczYTYzNDZmNTdkMWNkZGVjMDg0YWZkYjQ3ZmYwNDE0M2Q5NDBiMmI0NzhkMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZWMxMTc5YjlmYTNkZjRkZGIyMTRlZDIxYmY2MTliMGIwMGM0MDZiMWRjODg2N2MwOWExNDJhN2M2MzNmN2U2NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_75c1a026b0e84d2ab8801d1397ec7616",
+      "statement": "facet prompt 必须包含 facet、scope、oracle/commitments、out-of-scope、budget/stop condition；facet 返回 QA_FACET_RESULT，不可派或返回不完整时 qa 串行补验或标 BLOCKED/limits。",
+      "evidence": [
+        {
+          "resource": "repo://qa-skill/SKILL.md#L121-L149",
+          "version": "repo-lines-v1:sha256:ce51d2fc064e48703704d1beb2a3c6933ff54c3ff697bc8ae74fd92d277aa382:eyJzZWxlY3RlZExpbmVDb3VudCI6MjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBhZDk5ZDZmNjkyNzE1MTkzMTk2MTE0NDQ2MTFlYmFiZWMwNTRjODAwMDYzZWYxMjFiYTI0NGIwMjY4YTlhN2YiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdkNmM3ZmZiYWE4MjkzZDZkMjVhODVjZTQ2NjAwODlhYzg5YWFlOTRiNzQ3MzljMmMzNzE3ZjhiYjQ1OTljYmEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImI1OWE3YTIxZDI5ZTYzNmZjYzE1NDQ2OWE3NjgwZmQ2MjU2NTdmNWI2ZTNhMjUyMTBhNjI4M2YyZTg3OTczNDMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoyLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNhMjAwYzU5MDcyYWZjOWEwZTIzOThkZjM4OWUyYWFlYWUwNDA3NDkwNWE5MzE5OGY0NmZlZmE4OWUwYTlhNTkifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_7b25c477ba704b1fbfadaf3f2e728b87",
+      "statement": "full-qa.md 只在整项目 QA、持续质量门禁、发版门禁或定期体检时条件加载；普通 bounded QA 不加载它。",
+      "evidence": [
+        {
+          "resource": "repo://qa-skill/SKILL.md#L14-L14",
+          "version": "repo-lines-v1:sha256:a8f072546282b0b4423bece19a8b709c33de4f914b775b86353b9092fee935c7:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYThmMDcyNTQ2MjgyYjBiNDQyM2JlY2UxOWE4YjcwOWMzM2RlNGY5MTRiNzc1Yjg2MzUzYjkwOTJmZWU5MzVjNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYThmMDcyNTQ2MjgyYjBiNDQyM2JlY2UxOWE4YjcwOWMzM2RlNGY5MTRiNzc1Yjg2MzUzYjkwOTJmZWU5MzVjNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjMxMTEyNjE3YmEyNDQ1YzE1MGQ2Y2ZjNTdjZmYyNWI3MzczMzVhZmJjMmJiMGE4NjZmYjgxMjEwMWFhY2ZmNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiODNlMGRlZjg3NTUwMGE0Y2RkMmZmMTlmZjg3MThlZjcyMGUxZjdiMTQ5YTE0NGI2YmIxZDdkMjQxNmJmZTM4NyJ9"
+        },
+        {
+          "resource": "repo://qa-skill/references/full-qa.md#L1-L5",
+          "version": "repo-lines-v1:sha256:7f2d9978cbac0cea7b85b05b46cd9d65ed0d2c15f90ab283c882e8600e860970:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZDE0NTFkZTljOTBkODMzNzZjYmQ4ZWJhMjdiZGJiNTBkODNiYzdlYzYzNjA1Y2FhZmE3MGEzZDdlNDQ2ZjdiYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNWQ5Yzg4ZWFlNTAzNDFjZWUyYjZhYjcyOTIwZTFiNzliOGY0YjE3NDQ1Y2NiNjM2N2EyNzhlMDdkMzVkNWZjNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzVhMzA4OTBlMzAwOTE4NjVlYzMwMGIzMTEzYzhmY2VlZDhjYWZmNmQ5NzAxOWFhZTkyZmI0YmQ3MmRhMzMwNSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_3b3367d97c6c449f88036e9f54492f98",
+      "statement": ".qa/ 跨 run 记忆是 opt-in：没有 .qa/ 时 QA 不得静默创建，最多询问一次；存在时才能读写 .qa/** 并沉淀。",
+      "evidence": [
+        {
+          "resource": "repo://qa-skill/SKILL.md#L108-L110",
+          "version": "repo-lines-v1:sha256:14dffce8aaca930613f2bfae1ea45e7b844baaec31d8800827c5ad100038e4da:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMThkZjI3YjZjMjQ5MDYwODg1ZTg2NWVjYmEzN2U3ODcxZTQzNTRkMDU1YTdjYjExZTU1YTNhZTFmOTVmY2UyMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiN2M2ZmI1Zjk4NTcwNmY1MDE5NWU0ZjEyMmQ5OTQ5MDg1M2VhZjc0NzJkMGM4NGRiMmI2ZTViMDkzY2E2OWFhZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNWVhODY3NjRmYzc1ZGNmMDE4MTZjZjY2MWNlY2FlNDljYTg1NDU2MGMwNmUzZjhmNWVkN2NmNjUwNTkxOTY4OCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiODNlMGRlZjg3NTUwMGE0Y2RkMmZmMTlmZjg3MThlZjcyMGUxZjdiMTQ5YTE0NGI2YmIxZDdkMjQxNmJmZTM4NyJ9"
+        },
+        {
+          "resource": "repo://qa-skill/references/qa-memory.md#L1-L14",
+          "version": "repo-lines-v1:sha256:ca3fc6fbdb362ccacf0437c788f2e6e887d31be9dce5ad81cf0bcb9ecbe5dde1:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU4MTc5MzdhNGZjMTg1N2YzMDVlZGEwZDZhZDU4M2ZhZjMyZmUwMGFkZmNiYzJkZTY5ZDM3MTk2OGE1YjcwNTciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY2ZjI0NGUwODZjMGFlMmZhYzFjMjZmMmQ2MWY5NWExNjBhYWI0NjQ4N2M5MDU5N2ZmMzU2ZjIzYTQ1ZWU2ODYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjAxNzU2MzgwNTBhOGVmZWIxMDcwYmI3OThmM2Y0YTc2NWRlNjdhNzA3NTRlZjVhYjI2NmQ2ZjJmYWJjM2FhNDEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_5bb00b899b5240b2babc28ff0c1a7fa9",
+      "statement": "六阶段是需反复回看的思考关注区而非流水线；报告除 Overall Status: 外没有强制模板或固定结构。",
+      "evidence": [
+        {
+          "resource": "repo://qa-skill/SKILL.md#L6-L12",
+          "version": "repo-lines-v1:sha256:3e7883979d5498b50576d0d4bcb87e43bf9258bb2fe0a6a11b7256dc4e5f5af5:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNjIyMTczMDY1OGNkODZhZDI3MjIwMjc2MmFkNmU0NWJhZTI0YTlmYWQ4YWIyZGIyOWRkZWRlMDJhYjRkMzcwMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTA0YzBiNDg5OTcyOTIyNzNmMWZlNjEwNjJjYTJjMDAzYjM0MmEwNjg2OTU4ZjdmOWE3NjcwODcxMmQ1NDRiNSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTk4YzNhMjJkNWQ5NjVmZmFmNjQ3NGRlYzBlNDExNDZjOTEzMmI3ZDBkNDNjNGZjNWQ2N2M5ZjNiYmY3N2EzMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMjA1MmIwYTVmZTQ2MjkwMDllODYzN2ViOWZjNzFjZTJmZjcwMjVkODNhMzk5ZDBlMjhkN2I5MmViYzIxNTUwNyJ9"
+        },
+        {
+          "resource": "repo://qa-skill/SKILL.md#L77-L87",
+          "version": "repo-lines-v1:sha256:b015b84a0a05e5cda8a425ebca1631c375c3934766f4b1365b8f87574f2e8255:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkwNDRiYzQ1NDYxYzQ0MmYwMjZlYjZmZjA4MGM0MWJmZDQwMmYzZWRkZjAwZWM5Y2E5M2U5MWNhNTdmNTk2M2UiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQxOWE2NTgyZTBiZWY2MmE5NzFiZDQwNzZjYjk4NjQwOTJiMTBhNGI2NGM0NTA4NWZjNzQ3ZTYyNzBlNWJlYmEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjIzZDE2NjViNjJlNDc3OTk2ODZlMTc3ZDVjZjlmZmE1YjBhMzVhMWFmYzdjN2U3YTRhYWM4YzU1MjE3ODkzMGUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdhMTUxOWE5YjE0YzYyNmQ1OWJkNTJkNDQyYzRlZWU4ODdlMjJmNjc1ZTA4OTgwNjA3YzBmMjZkMTBiZGVkMGMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_ee596e42209142859ea50311966495a0",
+      "statement": "tests/qa-report-scope-boundary.test.mjs 用文本断言锁住报告边界：required failure 与 evidence gap/可选修复分开、缺失机制本身不判 FAIL、handoff 与 facet 契约仍存在。",
+      "evidence": [
+        {
+          "resource": "repo://tests/qa-report-scope-boundary.test.mjs",
+          "version": "repo-file-v1:sha256:9c7035c9ed0c2dfc56e3bc75dad51ea4bec5d30e147bf249cb53eef59ae5edce"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-19T19:25:11.333Z"
+  }
+}

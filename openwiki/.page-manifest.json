@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "pages": {
+    "/openwiki/overview.md": {
+      "pageVersion": "sha256:a6370e5301af6be355601cc84603e4278ebb8b77877463e4e109c908426d2479",
+      "completedBy": "claude-code",
+      "completedRunId": "8dc1a31b-f3c6-446d-8575-f8b5c1b53b98",
+      "gitHead": "bfc5c490b9266292b28e0be189e6f1acacb8bea5",
+      "sourceFingerprint": "sha256:926b32b3bea2d4c9e2fdbc86a4c2bc767cc3a1409c958d17d8f6b47351fe8657"
+    },
+    "/openwiki/qa-skill/contract.md": {
+      "gitHead": "bfc5c490b9266292b28e0be189e6f1acacb8bea5",
+      "sourceFingerprint": "sha256:c59e100623ce4e12b8cd1fa806b792dfc9b537fb44378d12a233623054eeb165",
+      "pageVersion": "sha256:757db3aa756a018a74694c9d8d705e8a2057b686ea0a5cbe7930023e4d9e2baf",
+      "completedBy": "claude-code",
+      "completedRunId": "1d92b13f-b182-4405-9ea6-01ba128c089e"
+    },
+    "/openwiki/quickstart.md": {
+      "pageVersion": "sha256:5050f3655e777b9ac083a25f55a9c91df998e577d9a9796bfc23b04332662849",
+      "completedBy": "claude-code",
+      "completedRunId": "8dc1a31b-f3c6-446d-8575-f8b5c1b53b98",
+      "gitHead": "bfc5c490b9266292b28e0be189e6f1acacb8bea5",
+      "sourceFingerprint": "sha256:926b32b3bea2d4c9e2fdbc86a4c2bc767cc3a1409c958d17d8f6b47351fe8657"
+    }
+  }
+}
